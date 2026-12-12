@@ -1162,5 +1162,8 @@
 "Collection": "Collection",
 "Ordered": "Ordered",
 "MyWishlist": "My Wishlist",
-"MyCollection": "My Collection"
+"MyCollection": "My Collection",
+"Request_Business_Account": "Request Business Account",
+"Business_Account_Pending": "Business Request - Pending",
+"Request_submitted_will_contact_soon": "Your request is submitted. We will contact you soon."
 }

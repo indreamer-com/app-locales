@@ -1162,5 +1162,8 @@
 "Collection": "Kollektsioon",
 "Ordered": "Tellitud",
 "MyWishlist": "Minu Soovinimekiri",
-"MyCollection": "Minu Kollektsioon"
+"MyCollection": "Minu Kollektsioon",
+"Request_Business_Account": "Taotle Ärikontot",
+"Business_Account_Pending": "Ärikonto Taotlus – Ootel",
+"Request_submitted_will_contact_soon": "Taotlus esitatud. Võtame Sinuga peagi ühendust."
 }

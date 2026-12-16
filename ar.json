@@ -1165,5 +1165,7 @@
 "MyCollection": "مجموعتي",
 "Request_Business_Account": "طلب حساب أعمال",
 "Business_Account_Pending": "طلب حساب أعمال - معلق",
-"Request_submitted_will_contact_soon": "تم إرسال طلبك. سنتواصل معك قريباً"
+"Request_submitted_will_contact_soon": "تم إرسال طلبك. سنتواصل معك قريباً",
+"NormalFabric": "قماش عادي",
+"PremiumFabric": "قماش فاخر"
 }

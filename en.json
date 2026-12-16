@@ -1076,7 +1076,7 @@
 "Fern_Frond": "Fern Frond",
 "Maple_leaf": "Maple leaf",
 "Pick_one_or_more_design_ideas": "Pick one or more design ideas",
-"Pick_a_fabric_color": "🔰Pick a fabric color",
+"Pick_a_fabric_color": "🔰\nPick a fabric color",
 "Get_your_dream_design": "Get your dream design!",
 "Get_your_favorite_style": "Get your favorite style!",
 "Pick_a_delivery_option": "🚚Pick a delivery option",
@@ -1165,5 +1165,7 @@
 "MyCollection": "My Collection",
 "Request_Business_Account": "Request Business Account",
 "Business_Account_Pending": "Business Request - Pending",
-"Request_submitted_will_contact_soon": "Your request is submitted. We will contact you soon."
+"Request_submitted_will_contact_soon": "Your request is submitted. We will contact you soon.",
+"NormalFabric": "Normal Fabric",
+"PremiumFabric": "Premium Fabric"
 }

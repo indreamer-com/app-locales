@@ -1165,5 +1165,7 @@
 "MyCollection": "Minu Kollektsioon",
 "Request_Business_Account": "Taotle Ärikontot",
 "Business_Account_Pending": "Ärikonto Taotlus – Ootel",
-"Request_submitted_will_contact_soon": "Taotlus esitatud. Võtame Sinuga peagi ühendust."
+"Request_submitted_will_contact_soon": "Taotlus esitatud. Võtame Sinuga peagi ühendust.",
+"NormalFabric": "Tavaline Kangas",
+"PremiumFabric": "Esmaklassiline Kangas"
 }

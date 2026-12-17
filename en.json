@@ -1167,5 +1167,6 @@
 "Business_Account_Pending": "Business Request - Pending",
 "Request_submitted_will_contact_soon": "Your request is submitted. We will contact you soon.",
 "NormalFabric": "Normal Fabric",
-"PremiumFabric": "Premium Fabric"
+"PremiumFabric": "Premium Fabric",
+"Email_already_in_use": "This email is already registered"
 }

@@ -287,7 +287,7 @@
 "Scan1": "Scan",
 "Test": "Test",
 "Purchase": "Purchase",
-"Staff": "Team member",
+"Staff": "Staff",
 "Slot": "Slot",
 "No_payment_data_available": "Uh-oh! There is nothing in here.",
 "Slot_Available": "Slot Available",
@@ -1168,5 +1168,12 @@
 "Request_submitted_will_contact_soon": "Your request is submitted. We will contact you soon.",
 "NormalFabric": "Normal Fabric",
 "PremiumFabric": "Premium Fabric",
-"Email_already_in_use": "This email is already registered"
+"Email_already_in_use": "This email is already registered",
+"Quantity": "Quantity",
+"Designer_Abaya": "Designer Abaya",
+"PersonalLuxury": "Personal Luxury",
+"LimitedStock": "Limited Stock!",
+"ToAddMoreAddressGoToSettings": "To add more addresses, go to - ⚙ Settings - from your homepage",
+"Designer_Abaya_Archive": "Designer Abaya Archive",
+"Readymade_Abaya_Archive": "Readymade Abaya Archive"
 }

@@ -1168,5 +1168,12 @@
 "Request_submitted_will_contact_soon": "تم إرسال طلبك. سنتواصل معك قريباً",
 "NormalFabric": "قماش عادي",
 "PremiumFabric": "قماش فاخر",
-"Email_already_in_use": "هذا البريد الإلكتروني مسجل بالفعل"
+"Email_already_in_use": "هذا البريد الإلكتروني مسجل بالفعل",
+"Quantity": "الكمية",
+"Designer_Abaya": "عباية مصممين",
+"PersonalLuxury": "فخامة شخصية",
+"LimitedStock": "كمية محدودة!",
+"ToAddMoreAddressGoToSettings": "لإضافة المزيد من العناوين، انتقل إلى - ⚙ الإعدادات - من صفحتك الرئيسية",
+"Designer_Abaya_Archive": "أرشيف عبايات المصممين",
+"Readymade_Abaya_Archive": "أرشيف العبايات الجاهزة"
 }

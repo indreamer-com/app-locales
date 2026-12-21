@@ -1175,5 +1175,8 @@
 "LimitedStock": "كمية محدودة!",
 "ToAddMoreAddressGoToSettings": "لإضافة المزيد من العناوين، انتقل إلى - ⚙ الإعدادات - من صفحتك الرئيسية",
 "Designer_Abaya_Archive": "أرشيف عبايات المصممين",
-"Readymade_Abaya_Archive": "أرشيف العبايات الجاهزة"
+"Readymade_Abaya_Archive": "أرشيف العبايات الجاهزة",
+"Theme": "المظهر",
+"DarkMode": "الوضع الداكن",
+"LightMode": "الوضع الفاتح"
 }

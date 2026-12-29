@@ -1198,5 +1198,6 @@
 "Promotion_Controls": "Kampaaniate Juhtelemendid",
 "Team_Controls": "Meeskonna Juhtelemendid",
 "Add_Staff": "Lisa liige",
-"Addon": "Lisatooted"
+"Addon": "Lisatooted",
+"Image_size_must_be_less_than_1_MB": "Pilt peab olema väiksem kui 1 MB"
 }

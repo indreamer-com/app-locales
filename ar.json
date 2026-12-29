@@ -1198,5 +1198,6 @@
 "Promotion_Controls": "عناصر التحكم بالعروض",
 "Team_Controls": "عناصر التحكم بالفريق",
 "Add_Staff": "إضافة عضو",
-"Addon": "إضافات الطلب"
+"Addon": "إضافات الطلب",
+"Image_size_must_be_less_than_1_MB": "يجب أن يكون حجم الصورة أقل من 1 ميجابايت"
 }

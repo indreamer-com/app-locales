@@ -1198,5 +1198,6 @@
 "Promotion_Controls": "Promotion Controls",
 "Team_Controls": "Team Controls",
 "Add_Staff": "Add member",
-"Addon": "Add-ons"
+"Addon": "Add-ons",
+"Image_size_must_be_less_than_1_MB": "Image must be less than 1MB"
 }

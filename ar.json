@@ -1199,5 +1199,9 @@
 "Team_Controls": "عناصر التحكم بالفريق",
 "Add_Staff": "إضافة عضو",
 "Addon": "إضافات الطلب",
-"Image_size_must_be_less_than_1_MB": "يجب أن يكون حجم الصورة أقل من 1 ميجابايت"
+"Image_size_must_be_less_than_1_MB": "يجب أن يكون حجم الصورة أقل من 1 ميجابايت",
+"Location1": "الموقع",
+"UploadImage1": "ارفعي صورة",
+"Camera": "الكاميرا",
+"Gallery1": "المعرض"
 }

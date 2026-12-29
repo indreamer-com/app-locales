@@ -1199,5 +1199,9 @@
 "Team_Controls": "Team Controls",
 "Add_Staff": "Add member",
 "Addon": "Add-ons",
-"Image_size_must_be_less_than_1_MB": "Image must be less than 1MB"
+"Image_size_must_be_less_than_1_MB": "Image must be less than 1MB",
+"Location1": "Location",
+"UploadImage1": "Upload image",
+"Camera": "Camera",
+"Gallery1": "Gallery"
 }

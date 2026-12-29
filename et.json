@@ -1199,5 +1199,9 @@
 "Team_Controls": "Meeskonna Juhtelemendid",
 "Add_Staff": "Lisa liige",
 "Addon": "Lisatooted",
-"Image_size_must_be_less_than_1_MB": "Pilt peab olema väiksem kui 1 MB"
+"Image_size_must_be_less_than_1_MB": "Pilt peab olema väiksem kui 1 MB",
+"Location1": "Asukoht",
+"UploadImage1": "Laadi pilt üles",
+"Camera": "Kaamera",
+"Gallery1": "Galerii"
 }
